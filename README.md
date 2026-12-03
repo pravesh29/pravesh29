@@ -11,9 +11,12 @@ Data analyst based in Gurugram, India, working in real estate sales. I build rep
 
 **On this profile**
 
-- [`real-estate-crm-data-model`](https://github.com/pravesh29/real-estate-crm-data-model): a sample PostgreSQL model for a property sales CRM, with synthetic data and funnel, cost, response-time, inventory and collections reports
-- [`advanced-sql`](https://github.com/pravesh29/advanced-sql): SQL practice and patterns
-- Earlier learning projects in Python and machine learning
+- [`real-estate-crm-data-model`](https://github.com/pravesh29/real-estate-crm-data-model): property sales CRM data model and reports (PostgreSQL)
+- [`commercial-leasing-crm`](https://github.com/pravesh29/commercial-leasing-crm): office-leasing deals, brokerage revenue and collections (PostgreSQL)
+- [`company-director-network`](https://github.com/pravesh29/company-director-network): matching director records and mapping company links (Python)
+- [`excel-reporting-etl`](https://github.com/pravesh29/excel-reporting-etl): messy Excel exports to one validated report (pandas)
+- [`apps-script-lead-automation`](https://github.com/pravesh29/apps-script-lead-automation): lead capture and follow-up on Google Sheets (Apps Script)
+- Earlier projects: hackathon chatbot, Lucene search engine, sentiment analysis, Coursera ML
 
 All work shown here is personal or sample work with generated data. Nothing here comes from an employer or client.
 
