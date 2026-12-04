@@ -1,6 +1,6 @@
 ## Hi, I'm Pravesh 👋
 
-Data analyst based in Gurugram, India, working in real estate sales. I build reporting, CRM workflows and automation that help sales and marketing teams see their pipeline clearly.
+Data analyst based in Gurugram, India, working in real estate. I build reporting, CRM workflows and automation that help sales and marketing teams see their pipeline clearly.
 
 **What I work with**
 
